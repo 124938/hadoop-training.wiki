@@ -1,3 +1,1 @@
 Shreyash
-Vijay
-Daidipya
